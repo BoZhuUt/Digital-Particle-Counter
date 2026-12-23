@@ -1,0 +1,31 @@
+{
+  "port": "COM28",
+  "passed": true,
+  "info": {
+    "firmware": "0.1.0-usb",
+    "board": "ALIENTEK-H743",
+    "device_id": 1104,
+    "revision_id": 8195,
+    "sysclk_hz": 400000000,
+    "hclk_hz": 200000000,
+    "usb_clock_hz": 48000000,
+    "adc_enabled": false
+  },
+  "stats": {
+    "uptime_ms": 737,
+    "rx_bytes": 1519,
+    "rx_overflows": 0,
+    "tx_completed": 114
+  },
+  "checks": [
+    "ping",
+    "identity_and_clocks",
+    "split_command",
+    "multiple_commands_one_write",
+    "echo_including_64_and_128_byte_responses",
+    "invalid_input_recovery",
+    "100_ping_roundtrips",
+    "three_serial_reopens"
+  ],
+  "elapsed_s": 0.084
+}

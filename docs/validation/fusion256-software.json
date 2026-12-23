@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-24",
+  "fusion_factors": [1,2,4,8,16,32,64,128,256],
+  "default_fusion": 8,
+  "unit_tests_passed": 28,
+  "unit_tests_failed": 0,
+  "gui_all_nine_choices_passed": true,
+  "checks": [
+    "Exact pulse width across four hardware sample rates and all new fusion factors",
+    "Fractional fused sample rates are not truncated",
+    "Partial tail uses actual center time and bin duration",
+    "Saved high-fusion pulse snippets include baseline context on both sides",
+    "Existing protocol, pulse and collection regressions"
+  ],
+  "data_source": "synthetic signals only; no serial or firmware changes"
+}

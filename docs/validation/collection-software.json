@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-24",
+  "hardware_accessed": false,
+  "data_source": "synthetic weak pulses and synthetic acquisition device only",
+  "unit_tests": {"passed": 24, "failed": 0, "existing": 15, "new": 9},
+  "gui_workflows": [
+    {"case": "target reached after an empty refresh and two multi-pulse frames", "passed": true, "refreshes": 3, "stored_pulses": 3, "all_detections": 4},
+    {"case": "close while capture is pending saves the completed frame before exit", "passed": true, "refreshes": 1, "stored_pulses": 1},
+    {"case": "synthetic transport interruption keeps prior pulses and stops", "passed": true, "stored_pulses": 1}
+  ],
+  "plot_review": "Synthetic overlay, height histogram, width histogram and exposure-normalized rate history rendered and inspected",
+  "limits": "Real 30 micrometer particle detection performance is not validated by these software checks. User-selected baseline, fusion, amplitude and width thresholds require signal validation. Acquisition gaps remain."
+}

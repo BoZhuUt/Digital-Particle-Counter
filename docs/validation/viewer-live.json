@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "frame_count": 3,
+  "header": {
+    "type": "waveform",
+    "protocol": 2,
+    "sequence": 156,
+    "sample_rate_hz": 1000000,
+    "samples": 100000,
+    "adc_bits": 16,
+    "bytes": 200000,
+    "crc32": 2407817716,
+    "adc_error": 0,
+    "dma_error": 0,
+    "adc_clock_hz": 25000000,
+    "trigger_count": 100000,
+    "dma_segments": 2,
+    "duration_us": 100000,
+    "acquire_ms": 100,
+    "timer_clock_hz": 200000000,
+    "ack_required": true,
+    "host_header_ms": 163.928,
+    "host_receive_ms": 233.5,
+    "acknowledged": true,
+    "usb_send_ms": 238,
+    "ack_wait_ms": 0,
+    "host_total_ms": 400.136
+  },
+  "pulse_summary": {
+    "complete_pulses": 999,
+    "observed_duration_s": 0.1,
+    "observed_rate_hz": 9990.0,
+    "median_width_us": 50.0,
+    "median_peak_v": 2.1940903334096284,
+    "interval_frequency_hz": 10000.0,
+    "partial_start": true,
+    "partial_end": false,
+    "rejected_short": 0,
+    "clipped_samples": 6,
+    "sample_resolution_us": 1.0
+  },
+  "status": "COM28 · 第 156 帧 · CRC32 通过 · 收帧已确认 · 整帧耗时 400.1 ms"
+}

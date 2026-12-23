@@ -53,3 +53,22 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# STM32CubeIDE project outputs
+.build/
+**/Debug/
+**/Release/
+**/.metadata/
+**/__pycache__/
+*.pyc
+*.launch.bak
+*.ioc.bak
+
+# Keep the desktop launcher despite the kernel-build *.cmd pattern above.
+!/启动上位机.cmd
+
+# Desktop test packages
+/releases/
+
+# Local acquisition sessions and exported waveforms
+/captures/

@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-18",
+  "firmware": "0.3.0-frame100k",
+  "protocol": 2,
+  "cubeide_build": {
+    "configuration": "Debug",
+    "errors": 0,
+    "warnings": 0,
+    "text_bytes": 80840,
+    "data_bytes": 348,
+    "bss_bytes": 218384
+  },
+  "offline_protocol_tests": {
+    "passed": 6,
+    "failed": 0,
+    "cases": [
+      "fragmented 100000-sample frame is acknowledged only after validation",
+      "corrupted payload produces NACK and no ACK",
+      "wrong hardware trigger count produces NACK",
+      "plot reduction preserves sparse peaks and endpoints",
+      "hysteresis frequency estimator crosses intermediate band",
+      "CSV roundtrip and tampered raw codes rejected"
+    ]
+  },
+  "tk_smoke": {
+    "passed": true,
+    "data_source": "saved real hardware frames",
+    "windows": [
+      "1 ms",
+      "50 ms",
+      "full frame"
+    ],
+    "checks": [
+      "replay CRC",
+      "pulse results",
+      "DMA boundary navigation",
+      "frame tail navigation"
+    ],
+    "live_board_frames": 3,
+    "live_report": "viewer-live.json"
+  },
+  "hardware": {
+    "flashed": true,
+    "download_verified": true,
+    "validated": true,
+    "report": "stage2-check.json",
+    "repeat_frames": 100
+  },
+  "pulse_tests": {
+    "passed": 9,
+    "hardware_frames": 20,
+    "hardware_report": "pulse-check.json"
+  }
+}
